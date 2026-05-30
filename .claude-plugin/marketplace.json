@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-marketplace.json",
+  "name": "codex-plan-review",
+  "owner": {
+    "name": "weekyear",
+    "email": "jwnsgus@gmail.com"
+  },
+  "description": "Codex 기반 Plan Review 하니스 — Claude가 plan을 작성하면 Codex가 검토하고 통과까지 반복합니다.",
+  "plugins": [
+    {
+      "name": "plan-review",
+      "source": "./plugins/plan-review",
+      "description": "Plan mode 종료 전 Codex가 설계를 자동 리뷰하고, 통과할 때까지 plan 수정을 유도하는 하니스.",
+      "category": "productivity",
+      "keywords": ["plan-mode", "codex", "review", "hooks"]
+    }
+  ]
+}

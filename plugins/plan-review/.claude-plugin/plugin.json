@@ -1,0 +1,13 @@
+{
+  "name": "plan-review",
+  "version": "1.0.0",
+  "description": "Plan mode 종료 전 Codex가 설계를 자동 리뷰하고, 통과할 때까지 plan 수정을 유도하는 하니스.",
+  "author": {
+    "name": "weekyear",
+    "email": "jwnsgus@gmail.com"
+  },
+  "homepage": "https://github.com/weekyear/claude-codex-plan-review",
+  "repository": "https://github.com/weekyear/claude-codex-plan-review",
+  "license": "MIT",
+  "keywords": ["plan-mode", "codex", "review", "hooks", "architecture"]
+}
